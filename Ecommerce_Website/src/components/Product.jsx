@@ -6,7 +6,7 @@ export default function Product() {
   const { id } = useParams();
   const [product, setProduct] = useState([]);
   useEffect(()=> {
-    fetch(`${API}/first/apiProduct`)
+    fetch(`${API}/first/apiproduct`)
     .then(res => res.json())
     .then(allproducts => {
       const product = allproducts.find(p => p._id === id);

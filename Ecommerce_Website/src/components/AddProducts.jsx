@@ -9,7 +9,7 @@ const [image,setImage]=useState("")
    const handleSubmit =async(e)=>{
     e.preventDefault();
     try {
-        const res = await fetch(`${API}/first/apiProduct`, {
+        const res = await fetch(`${API}/first/postproduct`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json"
@@ -63,7 +63,7 @@ const [image,setImage]=useState("")
           value={image}
           onChange={(e)=>{setImage(e.target.value)}}
         /><br /><br></br>
-        <button type="submit">Add Product</button>
+        <button type="submit">Add Product</button>&nbsp;&nbsp;&nbsp;
 
     </form>
    </div>

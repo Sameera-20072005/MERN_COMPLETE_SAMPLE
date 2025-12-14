@@ -5,7 +5,7 @@ import {API} from "../utils/api";
 export default function Products({ setCart, cart }) {
   const [products,setProducts]=useState([])
   useEffect(()=> {
-  fetch(`${API}/first/apiProduct`)
+  fetch(`${API}/first/apiproduct`)
   .then(res => res.json())
   .then(data => setProducts(data))
 },[])
@@ -16,7 +16,7 @@ export default function Products({ setCart, cart }) {
   const deleteProduct = async (id) => {
     const confirmDelete = window.confirm("Are you sure, you want to delete?");
     if(!confirmDelete) return;
-    const res = await fetch (`http://localhost:5000/first/deleteProduct/${id}`,
+    const res = await fetch (`http://localhost:5000/first/deleteproduct/${id}`,
       {
         method : "DELETE",
       }
@@ -42,7 +42,7 @@ export default function Products({ setCart, cart }) {
           <Link to={`/product/${p._id}`} className="view-btn">View</Link>
           <br></br>
           <button onClick={() => addToCart(p)}>Add To Cart</button>&nbsp;&nbsp;&nbsp;
-          <button onClick = {() => deleteProduct(p._id)}>Delete</button>
+          <button onClick = {() => deleteProduct(p._id)}>Delete</button>&nbsp;&nbsp;&nbsp;
           <br></br>
           <p>---------------------------------------------------------------</p>
 

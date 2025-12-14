@@ -16,7 +16,7 @@ export default function Login() {
             placeholder="Enter Email"
             onChange={(e)=>setEmail(e.target.value)}
         />
-        <button onClick={handleLogin}>Login</button>
+        &nbsp;&nbsp;&nbsp;<button onClick={handleLogin}>Login</button>
     </div>
   )
 }
